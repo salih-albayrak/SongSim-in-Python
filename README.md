@@ -1,7 +1,7 @@
 # SongSim in Python
 
-* SongSim is a method for analyzing and finding patterns in songs. It found by Collin Morris, Github: https://github.com/colinmorris/SongSim
-* When I looked to his code I found that it was written in CSS and JavaScript so I wanted to make a contribution to Python community.
+* SongSim is a method for analyzing and finding patterns in songs. It is invented by Collin Morris, Github: https://github.com/colinmorris/SongSim
+
 
 ## Samples from Gallery
 
